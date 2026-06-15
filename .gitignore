@@ -1,0 +1,9 @@
+.DS_Store
+__pycache__/
+*.pyc
+references/sources/books/*
+references/sources/transcripts/*
+references/sources/articles/*
+!references/sources/books/.gitkeep
+!references/sources/transcripts/.gitkeep
+!references/sources/articles/.gitkeep
